@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Data / Images (Optional: uncomment if your dataset is large)
+# *.jpg
+# *.png
+
+# macOS
+.DS_Store
+
+# ... other lines
+shape_predictor_68_face_landmarks.dat
